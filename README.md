@@ -115,7 +115,7 @@ APP_NAME="Website App"
 APP_URL=https://web-app.deshicreative.com
 
 DB_CONNECTION=mysql
-DB_HOST=160.30.208.11
+DB_HOST=127.0.0.1
 DB_DATABASE=web_app
 DB_USERNAME=root
 DB_PASSWORD=
